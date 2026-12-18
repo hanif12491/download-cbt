@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.1.1",
   "apkUrl": "https://github.com/hanif12491/download-cbt/releases/latest/download/IlmukuKelasku.apk",
-  "changelog": "Perbaikan sinkronisasi tombol selesai dan mode aksesibilitas."
+  "changelog": "Perbaikan sinkronisasi dan peningkatan keamanan ujian."
 }
